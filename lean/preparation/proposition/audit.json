@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At zero the probability is one half. At one half it is three eighths, giving the logarithm of eight thirds.",
+      "clause": "twoTimeEntropyBoundStrictMono",
+      "conclusion": "For two distinct increasing arguments the difference of the square roots in decreasing order is twice the argument difference divided by the sum of the roots. That sum is positive and less than two. Thus probability strictly decreases and entropy strictly increases.",
+      "definitions": "The probability is the sum of one, excess and the square root term all divided by four before taking the negative binary logarithm.",
+      "dependencies": "Rationalizing the root difference avoids assuming a finite derivative at the upper endpoint.",
+      "hypotheses": "The radicand stays nonnegative and the probability is at least one quarter, so the logarithm is continuous.",
+      "nonvacuity": "Both endpoints are defined and yield distinct positive entropy values.",
+      "quantifiers": "Both order and continuity assertions range over the closed interval from zero through one half.",
+      "scope_and_credit": "The comparison paragraph and Table I cite the probability formula of Nath and collaborators. Theorem 1 equations 12 and 13 give that formula. Both texts address the continuous function separately from the physical hypothesis.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "011b8c8cafc484d6839bbf007d3dbd11a6b8993f347d47f3c103fc5599952a98",
+  "repository": "lean4human/L4H-20261222-025125-A8BE-TwoTimeEntropyBoundStrictMono",
+  "reviewer_operation": "site-review-b-Uvdalk7LXEuZQ7H0RrehvRPltA4t4SR08yM6oixHA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Both order and continuity assertions range over the closed interval from zero through one half. The probability is the sum of one, excess and the square root term all divided by four before taking the negative binary logarithm. The radicand stays nonnegative and the probability is at least one quarter, so the logarithm is continuous. For two distinct increasing arguments the difference of the square roots in decreasing order is twice the argument difference divided by the sum of the roots. That sum is positive and less than two. Thus probability strictly decreases and entropy strictly increases.",
+  "source_digest": "4292f5dbb417ad26b6e43a164c0c4d46a669089905f623bed93e24c5e3600715",
+  "target_id": "proposition"
+}

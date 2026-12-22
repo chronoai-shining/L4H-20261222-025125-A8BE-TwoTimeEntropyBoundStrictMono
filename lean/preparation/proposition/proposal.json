@@ -1,0 +1,78 @@
+{
+  "clauses": [
+    {
+      "excerpt": "from 1 bit for α → 0 to log2(8/3) ≃ 1.415 bits at α = 1/2",
+      "id": "twoTimeEntropyBoundStrictMono",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  StrictMonoOn lgiTwoTimeEntropyBound (Set.Icc (0:ℝ) (1/2)) ∧\n  ContinuousOn lgiTwoTimeEntropyBound (Set.Icc (0:ℝ) (1/2)) ∧\n  lgiTwoTimeEntropyBound 0 = 1 ∧\n  lgiTwoTimeEntropyBound (1/2) = Real.log (8/3)/Real.log 2",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-022ec827ae31ff8edeaca7a125e231f9731006aa",
+  "reading": {
+    "en": {
+      "contribution": "Independent Lean proof of strict monotonicity, continuity and both exact endpoint identities.",
+      "credit": "Nath, Saha, Home and Sinha give the probability and min-entropy expressions. Carli and collaborators state the comparison and endpoint values. The scalar monotonicity is independently verified here.",
+      "motivation": "The source compares the two-time entropy curve and maximal certified entropy, using the earlier sharp bound.",
+      "statement": "The two-time entropy bound equal to the negative base-two logarithm of (1+α+√(1−2α))/4 extends continuously to the closed interval from zero to one half, is strictly increasing there, equals one at zero and equals log₂(8/3) at one half.",
+      "title": "Monotonicity and endpoints of the two-time certified entropy bound"
+    },
+    "zh": {
+      "contribution": "独立 Lean 证明严格单调性、连续性及两个端点恒等式。",
+      "credit": "保留源论文及其所引用先前工作的归属。",
+      "motivation": "对固定测量协议的概率与熵结论进行严格核验。",
+      "statement": "双时刻认证熵下界为 (1+α+√(1−2α))/4 的负二为底对数，连续延拓至零至二分之一闭区间，在该区间严格递增，零处为一，二分之一处为 log₂(8/3)。",
+      "title": "双时刻认证熵下界的单调性与端点"
+    }
+  },
+  "repository": "lean4human/L4H-20261222-025125-A8BE-TwoTimeEntropyBoundStrictMono",
+  "review_scope": {
+    "boundary_cases": "Includes both endpoints, even though the underlying positive-violation theorem excludes zero.",
+    "correspondence": {
+      "conclusion": "The two-time entropy bound equal to the negative base-two logarithm of (1+α+√(1−2α))/4 extends continuously to the closed interval from zero to one half, is strictly increasing there, equals one at zero and equals log₂(8/3) at one half.",
+      "correspondence": "The exact logarithmic function corresponds to the previous two-time optimum. Scalar continuous extension and endpoints preserve the stated limit and sharp maximum.",
+      "definitions": "The variable alpha ranges over the closed interval zero to one half, with the probability formula from Nath et al. Its base-two logarithm is well defined throughout that range.",
+      "hypotheses": "The variable alpha ranges over the closed interval zero to one half, with the probability formula from Nath et al. Its base-two logarithm is well defined throughout that range.",
+      "reviewer": "site-review-b-Uvdalk7LXEuZQ7H0RrehvRPltA4t4SR08yM6oixHA",
+      "scope": "Page 7, Section IV.B, comparison paragraph and Table I",
+      "source_statement": "The two-time entropy bound equal to the negative base-two logarithm of (1+α+√(1−2α))/4 extends continuously to the closed interval from zero to one half, is strictly increasing there, equals one at zero and equals log₂(8/3) at one half."
+    },
+    "dependencies": "Finite probability sums, the real logarithm and square root, and for the qubit targets real Bloch rotations.",
+    "domains": "The variable alpha ranges over the closed interval zero to one half, with the probability formula from Nath et al. Its base-two logarithm is well defined throughout that range.",
+    "nonvacuity": "At alpha one half the maximum probability is three eighths; its entropy gives the reported endpoint.",
+    "preparer": "site-publication-022ec827ae31ff8edeaca7a125e231f9731006aa",
+    "reviewer": "site-review-b-Uvdalk7LXEuZQ7H0RrehvRPltA4t4SR08yM6oixHA",
+    "source_sha256": "4292f5dbb417ad26b6e43a164c0c4d46a669089905f623bed93e24c5e3600715",
+    "target_digest": "07914f967fcc35b50c4442f879736d7bbd44f0e3e942649dca5b80326c1a33ff"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Pingal Pratyush Nath",
+      "Debashis Saha",
+      "Dipankar Home",
+      "Urbasi Sinha"
+    ],
+    "locator": "Page 7, Section IV.B, comparison paragraph and Table I",
+    "path": "README.md",
+    "prior_credit": "Nath, Saha, Home and Sinha give the probability and min-entropy expressions. Carli and collaborators state the comparison and endpoint values. The scalar monotonicity is independently verified here.",
+    "revision": "022ec827ae31ff8edeaca7a125e231f9731006aa",
+    "sha256": "4292f5dbb417ad26b6e43a164c0c4d46a669089905f623bed93e24c5e3600715"
+  },
+  "source_digest": "4292f5dbb417ad26b6e43a164c0c4d46a669089905f623bed93e24c5e3600715",
+  "sources": {
+    "README.md": {
+      "sha256": "4292f5dbb417ad26b6e43a164c0c4d46a669089905f623bed93e24c5e3600715"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nnoncomputable def lgiTwoTimeEntropyBound (α : ℝ) : ℝ :=\n  -Real.log ((1+α+Real.sqrt (1-2*α))/4)/Real.log 2\n\ndef wishpool_target_prop : Prop :=\n  StrictMonoOn lgiTwoTimeEntropyBound (Set.Icc (0:ℝ) (1/2)) ∧\n  ContinuousOn lgiTwoTimeEntropyBound (Set.Icc (0:ℝ) (1/2)) ∧\n  lgiTwoTimeEntropyBound 0 = 1 ∧\n  lgiTwoTimeEntropyBound (1/2) = Real.log (8/3)/Real.log 2\n",
+    "state": "preparing",
+    "target_digest": "07914f967fcc35b50c4442f879736d7bbd44f0e3e942649dca5b80326c1a33ff"
+  },
+  "target_id": "proposition"
+}
