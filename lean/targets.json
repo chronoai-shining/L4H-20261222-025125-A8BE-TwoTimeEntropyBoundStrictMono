@@ -9,5 +9,36 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-025125-A8BE-TwoTimeEntropyBoundStrictMono",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "07914f967fcc35b50c4442f879736d7bbd44f0e3e942649dca5b80326c1a33ff",
+      "source": {
+        "revision": "022ec827ae31ff8edeaca7a125e231f9731006aa",
+        "path": "README.md",
+        "sha256": "4292f5dbb417ad26b6e43a164c0c4d46a669089905f623bed93e24c5e3600715",
+        "authors": [
+          "Pingal Pratyush Nath",
+          "Debashis Saha",
+          "Dipankar Home",
+          "Urbasi Sinha"
+        ],
+        "locator": "Page 7, Section IV.B, comparison paragraph and Table I",
+        "prior_credit": "Nath, Saha, Home and Sinha give the probability and min-entropy expressions. Carli and collaborators state the comparison and endpoint values. The scalar monotonicity is independently verified here."
+      },
+      "reading": {
+        "en": {
+          "statement": "The two-time entropy bound equal to the negative base-two logarithm of (1+α+√(1−2α))/4 extends continuously to the closed interval from zero to one half, is strictly increasing there, equals one at zero and equals log₂(8/3) at one half.",
+          "title": "Monotonicity and endpoints of the two-time certified entropy bound",
+          "value": "The source compares the two-time entropy curve and maximal certified entropy, using the earlier sharp bound."
+        },
+        "zh": {
+          "statement": "双时刻认证熵下界为 (1+α+√(1−2α))/4 的负二为底对数，连续延拓至零至二分之一闭区间，在该区间严格递增，零处为一，二分之一处为 log₂(8/3)。",
+          "title": "双时刻认证熵下界的单调性与端点",
+          "value": "逐项核验原文中随机性下界及取等条件。"
+        }
+      }
+    }
+  }
 }
