@@ -12,21 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "07914f967fcc35b50c4442f879736d7bbd44f0e3e942649dca5b80326c1a33ff",
-      "source": {
-        "revision": "022ec827ae31ff8edeaca7a125e231f9731006aa",
-        "path": "README.md",
-        "sha256": "4292f5dbb417ad26b6e43a164c0c4d46a669089905f623bed93e24c5e3600715",
-        "authors": [
-          "Pingal Pratyush Nath",
-          "Debashis Saha",
-          "Dipankar Home",
-          "Urbasi Sinha"
-        ],
-        "locator": "Page 7, Section IV.B, comparison paragraph and Table I",
-        "prior_credit": "Nath, Saha, Home and Sinha give the probability and min-entropy expressions. Carli and collaborators state the comparison and endpoint values. The scalar monotonicity is independently verified here."
-      },
       "reading": {
         "en": {
           "statement": "The two-time entropy bound equal to the negative base-two logarithm of (1+α+√(1−2α))/4 extends continuously to the closed interval from zero to one half, is strictly increasing there, equals one at zero and equals log₂(8/3) at one half.",
@@ -38,7 +23,46 @@
           "title": "双时刻认证熵下界的单调性与端点",
           "value": "逐项核验原文中随机性下界及取等条件。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Includes both endpoints, even though the underlying positive-violation theorem excludes zero.",
+        "correspondence": {
+          "conclusion": "The two-time entropy bound equal to the negative base-two logarithm of (1+α+√(1−2α))/4 extends continuously to the closed interval from zero to one half, is strictly increasing there, equals one at zero and equals log₂(8/3) at one half.",
+          "correspondence": "The exact logarithmic function corresponds to the previous two-time optimum. Scalar continuous extension and endpoints preserve the stated limit and sharp maximum.",
+          "definitions": "The variable alpha ranges over the closed interval zero to one half, with the probability formula from Nath et al. Its base-two logarithm is well defined throughout that range.",
+          "hypotheses": "The variable alpha ranges over the closed interval zero to one half, with the probability formula from Nath et al. Its base-two logarithm is well defined throughout that range.",
+          "reviewer": "site-review-b-Uvdalk7LXEuZQ7H0RrehvRPltA4t4SR08yM6oixHA",
+          "scope": "Page 7, Section IV.B, comparison paragraph and Table I",
+          "source_statement": "The two-time entropy bound equal to the negative base-two logarithm of (1+α+√(1−2α))/4 extends continuously to the closed interval from zero to one half, is strictly increasing there, equals one at zero and equals log₂(8/3) at one half."
+        },
+        "dependencies": "Finite probability sums, the real logarithm and square root, and for the qubit targets real Bloch rotations.",
+        "domains": "The variable alpha ranges over the closed interval zero to one half, with the probability formula from Nath et al. Its base-two logarithm is well defined throughout that range.",
+        "evidence": {
+          "audit_sha256": "e0d3a3696806699530a293b43b4792c58caf993451900ac6e14aeb086f9b14b0",
+          "owner_pull_request": 1,
+          "proposal_sha256": "011b8c8cafc484d6839bbf007d3dbd11a6b8993f347d47f3c103fc5599952a98"
+        },
+        "nonvacuity": "At alpha one half the maximum probability is three eighths; its entropy gives the reported endpoint.",
+        "preparer": "site-publication-022ec827ae31ff8edeaca7a125e231f9731006aa",
+        "reviewer": "site-review-b-Uvdalk7LXEuZQ7H0RrehvRPltA4t4SR08yM6oixHA",
+        "source_sha256": "4292f5dbb417ad26b6e43a164c0c4d46a669089905f623bed93e24c5e3600715",
+        "target_digest": "07914f967fcc35b50c4442f879736d7bbd44f0e3e942649dca5b80326c1a33ff"
+      },
+      "source": {
+        "authors": [
+          "Pingal Pratyush Nath",
+          "Debashis Saha",
+          "Dipankar Home",
+          "Urbasi Sinha"
+        ],
+        "locator": "Page 7, Section IV.B, comparison paragraph and Table I",
+        "path": "README.md",
+        "prior_credit": "Nath, Saha, Home and Sinha give the probability and min-entropy expressions. Carli and collaborators state the comparison and endpoint values. The scalar monotonicity is independently verified here.",
+        "revision": "022ec827ae31ff8edeaca7a125e231f9731006aa",
+        "sha256": "4292f5dbb417ad26b6e43a164c0c4d46a669089905f623bed93e24c5e3600715"
+      },
+      "state": "ready",
+      "target_digest": "07914f967fcc35b50c4442f879736d7bbd44f0e3e942649dca5b80326c1a33ff"
     }
   }
 }
